@@ -11,7 +11,7 @@
     "check-shell-pin": "node scripts/check-shell-pin.mjs"
   },
   "dependencies": {
-    "@oimlsmart/site-shell": "0.2.4",
+    "@oimlsmart/site-shell": "0.2.6",
     "astro": "^7.0.7",
     "@astrojs/mdx": "^7.0.2",
     "@astrojs/vue": "^7.0.0",
